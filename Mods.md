@@ -1,183 +1,174 @@
-* [TerraFirmaGreg] Core Mod
-
-* Appliedenergistics2 extended life
-1. AE2WTLib
-2. WirelessFluidTerminal
-3. WirelessInterfaceTerminal
-4. WirelessPatternTerminal
-5. WirelessCraftingTerminal
-6. Fluid Craft for AE2
-7. AEAdditions
-8. AE Network Visualiser
-9. Better p2p
-10. Extra CPUs
-11. SpatialCompat
-
-* Gregtech
-1. GregicalityMultiblocks
-2. GregTech Food Option
-3. Devtech
-4. Mechtech
-5. Multiblocktweaker
-6. HtmlTech
-7. ModularUI
-8. CB Multipart
-9. CodeChickenLib
-
-* TerraFirmaCraft
-1. TFC-Florae
-2. TFCMedicinal
-3. TFC Farming
-4. Terrafirmathings
-5. TFCAgedDrinks
-6. TFCAlloyCalc
-7. WaterFlasks
-8. CellarAddon
-9. TFCTech-Unofficial
-10. TFC Towerheat
-11. TFC TooHotAroundHere
-12. Floraefixes
-13. HorsePowerTFC
-14. AstikorCarts [Horse Carts] for TFC
-15. Sink
-16. TFC Ambiental
-17. Hot or not
-18. FirmaLife
-
-* Galacticraft
-1. ExtraPlanets
-2. AsmodeusCore
-3. PlanetProgression
-4. MJRLegendsLib
-
-* OpenComputers
-1. GalacticComputers
-
-* FTBLib
-1. FTBBackups
-2. FTBQuests
-3. FTBUtilities
-4. Item Filters
-
-* Project Red - Core
-1. Project Red - Fabrication
-2. Project Red - Illumination
-3. Project Red - Integration
-4. MrTJPCore
-
-* ModularPowersuits
-1. Numina
-
-* Weather2Remastered
-1. CoroUtil 
-
-* HadEnoughItems
-1. FindMyItemsAndFluids
-2. JEI Utilities
-3. Just Enough Calculation
-4. Just Enough Throwing In Fluids (JETIF)
-5. More Overlays
-
-* The One Probe
-1. TOP Addons
-2. TOP Extras
-
-* Chisel
-1. CTM
-2. Xtones
-
-* BuildingGadgets
-* LittleTiles
-* Catwalks 4
-* Horizontal Glass Panes
-* ArchitectureCraft - TridentMC Version
-
-* Moving Elevators
-1. SuperMartijn642's Core Lib
-2. SuperMartijn642's Config Lib
-
-* Just Stargate Mod
-* Ender Storage continuation
-* Puddles
-* Traveler's Backpack
-* Tool Belt
-
-* HT's TreeChop
-* Dynamic Darkness
-* dan's Mouse Tweaks
-* dan's Crafting Tweaks
-* Inventory Bogo Sorter
-* JourneyMap
-* Keyboard Wizard
-* Corpse
-* Carry On
-* Baubles-LTS
-
-* CensoredASM
-* Universal Tweaks
-* 燐/Hesperus
-* Performant
-* Particle Culling
-* RandomPatches (Forge)
-* NaNPolice
-* FPS Reducer
-* Foam​Fix
-* FastWorkbench
-* FastFurnace
-* Client Tweaks
-* Sledgehammer
-* MixinBooter
-* No Advancements
-* Toast Control
-* Stuff A Sock In It
-* Resource Loader
-* RoughlyEnoughIDs
-* Shadowfacts' Forgelin
-* Redstone Flux
-* Bansōkō [絆創膏] - Mod Patcher
-* ModDirector
-* Brandon's Core
-* CreativeCore
-* Placebo
-* p455w0rd's Library
-* OreLib
-* Fantastic Lib
-
-* Smooth Font
-* Smooth Scrolling Everywhere (Forge)
-* Sound Filters
-* Better Foliage
-* AmbientSounds 5
-* Better Chat
-* Blur
-* Chunk Animator
-* Coloured Tooltips
-* Custom Loading Screen
-* CustomSkinLoader
-* Dynamic Surroundings
-* FancyMenu [Forge]
-* Konkrete [Forge]
-* Inventory HUD+
-* ItemPhysic Lite
-* Tips
-* RealBench
-* Faster Ladder Climbing
-* Default Options
-
-* DiscordRichPresence
-1. Erdbeerbaer's GUI Library
-
-* CraftTweaker
-1. InWorldCrafting
-2. LootTweaker
-3. ModTweaker
-4. MTLib
-5. Dropt
-6. Athenaeum
-
-* GroovyScript
-
-* Charset Lib
-1. Charset Immersion
-2. Charset Crafting
-
+<ul>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/charset-lib">Charset Lib (by asiekierka)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/more-overlays">More Overlays (by feldim245)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfc-florae-fixes">TFC Florae Fixes (by BananaFructa)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/spatialcompat">SpatialCompat (by MrDj200)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/inventory-bogo-sorter">Inventory Bogo Sorter (by brachy84)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/shadowfacts-forgelin">Shadowfacts' Forgelin (by ShadowfactsDev)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/oxygen-teleportation">Oxygen: Teleportation (by austeretony)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge">Inventory HUD+ (by dmitrylovin)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tool-belt">Tool Belt (by gigaherz)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/corpse">Corpse (by henkelmax)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/project-red-integration">Project Red - Integration (by MrTJP)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ae2-extended-life">AE2 Unofficial Extended Life (by PrototypeTrousers)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/legendary-tooltips">Legendary Tooltips [Forge] (by Grend_G)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfc-towerheat">TFC TowerHeat (by BananaFructa)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/faster-ladder-climbing">Faster Ladder Climbing (by maddachshund)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/devtech">Devtech (by brachy84)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/project-red-illumination">Project Red - Illumination (by MrTJP)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ctm">ConnectedTexturesMod (by tterrag1098)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfc-alloy-calculator">TFC Alloy Calculator (by Quarris)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/gregtech-food-option">GregTech Food Option (by bruberu)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/foamfix-optimization-mod">Foam​Fix (by asiekierka)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ambientsounds">AmbientSounds 5 (by CreativeMD)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfc-aged-drinks">TFC Aged Drinks (by Lumintorious)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/betterp2p">Better P2P (by lacuda55)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/dans-mouse-tweaks">dan's Mouse Tweaks (by CleanroomMC)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/mrtjpcore">MrTJPCore (by MrTJP)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ae2-wireless-terminal-lts">AE2 Wireless Terminal-LTS (by X_Niter)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/charset-crafting">Charset Crafting (by asiekierka)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/sound-filters">Sound Filters (by Tmtravlr)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/mtlib">MTLib (by Jaredlll08)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/smooth-font">Smooth Font (by bre2el)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/coroutil">CoroUtil (by Corosus)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/jetif">Just Enough Throwing In Fluids (JETIF) (by Lykrast)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tips">Tips (by DarkhaxDev)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8">CodeChicken Lib 1.8.+ (by covers1624)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/jsg">Just Stargate Mod (Aunis: Resurrection) (by minedragoncz_)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/asmodeuscore">AsmodeusCore (by BlesseNtumble)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/horizontal-glass-panes">Horizontal Glass Panes (by TabithaStrong)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/no-advancements">No Advancements (by laike_endaril)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/customskinloader">CustomSkinLoader (by xfl03)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/better-loading-screen">Custom Loading Screen (by AlexIIL)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/toast-control">Toast Control (by Shadows_of_Fire)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/simple-login">Simple Login (by seraph_jack)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/performant">Performant (by someaddon)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/dropt">Dropt (by codetaylor)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/had-enough-items">Had Enough Items (by CleanroomMC)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/grand-economy">Grand Economy (by The_Fireplace)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/multiblocktweaker">MultiblockTweaker (by Eutropium)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/fps-reducer">FPS Reducer (by bre2el)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/oxygen-market">Oxygen: Market (by austeretony)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/redstone-flux">Redstone Flux (by TeamCoFH)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfc-farming">TFC Farming (by BananaFructa)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/modularui">ModularUI (by CleanroomMC)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/universal-tweaks">Universal Tweaks (by ACGaming56)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/jei-utilities">JEI Utilities (by vfyjxf_)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/bookshelf">Bookshelf (by DarkhaxDev)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/oxygen-core">Oxygen Core (by austeretony)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ae2-fluid-crafting-rework">AE2 Fluid Crafting Rework (by jojo2k333)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/fastworkbench">FastWorkbench (by Shadows_of_Fire)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/hesperus">燐/Hesperus (by kappa_maintainer)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/default-options">Default Options (by BlayTheNinth)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/sink">Sink (by Lylythii)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/modtweaker">ModTweaker (by Jaredlll08)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/oxygen-exchange">Oxygen: Exchange (by austeretony)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/project-red-core">Project Red - Core (by MrTJP)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/astikorcarts-tfc">AstikorCarts [Horse Carts] for TFC (by ACGaming56)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge">FTB Quests (Forge) (by FTB)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/better-foliage">Better Foliage (by octarine_noise)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/project-red-fabrication">Project Red - Fabrication (by MrTJP)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/p455w0rds-library">p455w0rd's Library (by TheRealp455w0rd)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfc-cellars-add-on">TFC: TNG Cellars Add-on (by SharkeyMyrl)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/keyboard-wizard">Keyboard Wizard (by mrnerdy42)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/extraplanets">ExtraPlanets (by MJRLegends)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/crafttweaker">CraftTweaker (by Jaredlll08)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/puddles">Puddles (by OrderedChaosDev)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/gregtech-ce-unofficial">GregTech CE: Unofficial (by dandannoodlesman)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/athenaeum">Athenaeum (by codetaylor)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ae-additions-extra-cells-2-fork">AE Additions - ExtraCells2 Fork (by MasterYodAT9G)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/terrafirmagreg-tfcambiental">[TerraFirmaGreg] TFCAmbiental (by SpeeeDCraft_YT)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/reid">RoughlyEnoughIDs (by Lylythii)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/wireless-pattern-terminal">Wireless Pattern Terminal (by TheRealp455w0rd)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/travelers-backpack">Traveler's Backpack (by Tiviacz1337)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/cb-multipart">CB Multipart (by covers1624)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/brandons-core">Brandon's Core (by brandon3055)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ae2-network-visualiser">AE2 Network Visualiser (by brandon3055)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/horse-power-tfc">Horse Power for TFC (by ACGaming56)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/building-gadgets">Building Gadgets (by Direwolf20)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/dynamic-darkness">Dynamic Darkness (by GitHubActions)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfctech-unofficial">TFCTech Unofficial (by dis4str)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/galactic-computers">Galactic Computers (by vyo2003)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfg-mod">[TerraFirmaGreg] Core Mod (by SpeeeDCraft_YT)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings">Dynamic Surroundings (by OreCruncher)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/treechop">HT's TreeChop (by hammertater)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/bansoko">Bansōkō [絆創膏] - Mod Patcher (by Rongmario)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/chisel">Chisel (by tterrag1098)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/itemphysic-lite">ItemPhysic Lite (by CreativeMD)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/eguilib">Erdbeerbaer's GUI Library (by ErdbeerbaerLP)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/stuff-a-sock-in-it">Stuff A Sock In It (by DarkhaxDev)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/htmltech">htmlTech (by htmlcsjs)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib">SuperMartijn642's Core Lib (by SuperMartijn642)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/loottweaker">LootTweaker (by Daomephsta)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/baubles-lts">Baubles-LTS (by X_Niter)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/top-addons">TOP Addons (by DrManganese)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/entity-culling">Entity Culling (by meldexun)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/client-tweaks">Client Tweaks (by BlayTheNinth)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/findmyitemsandfluids">FindMyItemsAndFluids (by hjaeee)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/mixin-booter">MixinBooter (by Rongmario)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/firmalife">FirmaLife (by EERussianguy)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/orelib">OreLib (by OreCruncher)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/the-one-probe">The One Probe (by McJty)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/inworldcrafting">InWorldCrafting (by IterationFunk)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ftb-backups-forge">FTB Backups (Forge) (by FTB)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/wireless-interface-terminal">AE2 Wireless Interface Terminal (by TheRealp455w0rd)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/discordrpc">DiscordRichPresence (by ErdbeerbaerLP)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/placebo">Placebo (by Shadows_of_Fire)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/oxygen-mail">Oxygen: Mail (by austeretony)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/creativecore">CreativeCore (by CreativeMD)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/clumps">Clumps (by Jaredlll08)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/randompatches-forge">RandomPatches (Forge) (by TheRandomLabs)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/oxygen-players-list">Oxygen: Players List (by austeretony)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/terrafirmagreg-hot-or-not">[TerraFirmaGreg] Hot Or Not (by SpeeeDCraft_YT)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/nanpolice">NaNPolice (by Charles445)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/oxygen-player-interaction">Oxygen: Player Interaction (by austeretony)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-12-continuation">Ender Storage continuation (by igentuman)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/xtones">Xtones (by TehNut)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfc-medicinal">TFC Medicinal (by Lumintorious)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/konkrete">Konkrete [Forge] (by Keksuccino)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/groovyscript">GroovyScript (by CleanroomMC)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/terrafirmacraft">TerraFirmaCraft (by Dries007)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/wireless-fluid-terminal">AE2 Wireless Fluid Terminal (by TheRealp455w0rd)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/galacticraft-legacy">Galacticraft Legacy (by TeamGalacticraft)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/extracpus">Extra CPUs (by DamnRelentless)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/fancymenu-forge">FancyMenu [Forge] (by Keksuccino)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/littletiles">LittleTiles (by CreativeMD)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/mjrlegendslib">MJRLegends Lib (by MJRLegends)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/oxygen-currency-providers">Oxygen: Currency Providers (by austeretony)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/chunk-animator">Chunk Animator (by Lumien231)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib">SuperMartijn642's Config Lib (by SuperMartijn642)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/resource-loader">Resource Loader (by Lumien231)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/mechtech">MechTech (by brachy84)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere">Smooth Scrolling Everywhere (Forge) (by shedaniel)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/gregicality-multiblocks">Gregicality Multiblocks (by Tech22)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/lolasm">CensoredASM (by Rongmario)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/oxygen-menu">Oxygen: Menu (by austeretony)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ftb-library-legacy-forge">FTB Library (Forge) (Legacy) (by FTB)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/planet-progression">Planet Progression (by MJRLegends)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/wireless-crafting-terminal">Wireless Crafting Terminal (by TheRealp455w0rd)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/moddirector">ModDirector (by RealHansWasser)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/just-enough-calculation">Just Enough Calculation (by towdium)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/better-chat">Better Chat (by LlamaLad7)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/carry-on">Carry On (by Tschipp)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/blur">Blur (by tterrag1098)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfc-florae">TFC Florae (by Verph)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/fantastic-lib">Fantastic Lib (by laike_endaril)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/catwalks-4">Catwalks 4 (by dmf444)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/renderlib">RenderLib (by meldexun)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/opencomputers">OpenComputers (by Sangar_)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/weather-2-remastered">Weather 2 - Remastered (by Mrbt0907)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/journeymap">JourneyMap (by techbrew)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/item-filters">Item Filters (by LatvianModder)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/tfc-toohotaroundhere">TFC TooHotAroundHere (by BananaFructa)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/sledgehammer">Sledgehammer (by LX_Gaming)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/architecturecraft-tridev">ArchitectureCraft - TridentMC Version (by darkevilmac)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/moving-elevators">Moving Elevators (by SuperMartijn642)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/particle-culling">Particle Culling (by bl4ckscor3)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/terrafirmathings">TerraFirmaThings (by Lyeoj)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/top-extras">TOP Extras (by Tech22)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/ftb-utilities-forge">FTB Utilities (Forge) (by FTB)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/dans-crafting-tweaks">dan's Crafting Tweaks (by CleanroomMC)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/oxygen-shop">Oxygen: Shop (by austeretony)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/charset-immersion">Charset Immersion (by asiekierka)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/water-flasks">TFC Water Flasks (by gaelmare)</a></li>
+</ul>
