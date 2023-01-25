@@ -18,4 +18,4 @@
 
 `-XX:+UnlockExperimentalVMOptions -XX:MaxGCPauseMillis=100 -XX:+DisableExplicitGC -XX:TargetSurvivorRatio=90 -XX:G1NewSizePercent=50 -XX:G1MaxNewSizePercent=80 -XX:G1MixedGCLiveThresholdPercent=35 -XX:+AlwaysPreTouch -XX:+UseBiasedLocking -XX:+ParallelRefProcEnabled -XX:+UseConcMarkSweepGC -XX:+UseParNewGC -XX:+CMSIncrementalPacing -XX:ParallelGCThreads=2 -XX:ConcGCThreads=2 -XX:+AggressiveOpts -XX:-UseGCOverheadLimit -XX:+ExplicitGCInvokesConcurrent -XX:+UseFastAccessorMethods -XX:+OptimizeStringConcat -XX:+UseAdaptiveGCBoundary -d64`
 
-**Включите этот [ресурспак](https://github.com/TerraFirmaGreg-New-Horizons/TFG-NewHorizons-1.12.2/blob/main/resourcepacks/TFC%2BFlorae%2BLite.zip), чтобы включить «облегченный» режим. Тогда сборка будет потреблять значительно меньше оперативной памяти.**
+**Включите этот [ресурспак](https://github.com/TerraFirmaGreg-New-Horizons/TFG-NewHorizons-1.12.2/tree/main/normal/overrides/resourcepacks), чтобы включить «облегченный» режим. Тогда сборка будет потреблять значительно меньше оперативной памяти.**
