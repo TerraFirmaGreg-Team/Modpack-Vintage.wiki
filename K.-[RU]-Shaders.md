@@ -14,3 +14,7 @@
 ![Chocapic13](https://media.discordapp.net/attachments/1002704631966736457/1097820094362562682/2023-04-18_12.42.30.png?width=1216&height=684)
 [Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097819544652873779/1Chocapic13V9.1.zip) / 
 [Файл настроек](https://cdn.discordapp.com/attachments/1002704631966736457/1097819545001005167/1Chocapic13V9.1.zip.txt)
+### Complementary RE [r2.0.3]
+![Complementary New in Rai](https://cdn.discordapp.com/attachments/1002704631966736457/1097821854439321760/2023-04-18_12.51.03.png)
+[Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097821855034900562/1ComplementaryReimaginedr2.0.3.zip) /
+[Файл настроек](https://cdn.discordapp.com/attachments/1002704631966736457/1097821855332708412/1ComplementaryReimaginedr2.0.3.zip.txt)
