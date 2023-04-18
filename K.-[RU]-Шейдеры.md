@@ -21,8 +21,8 @@
 
 ### Chocapic13 [V9.1]
 ![Chocapic13](https://media.discordapp.net/attachments/1002704631966736457/1097820094362562682/2023-04-18_12.42.30.png?width=1216&height=684)
-![Normal](https://cdn.discordapp.com/attachments/1002704631966736457/1097827579190317086/ChocoPic.png?width=1216&height=684)
-![Cave](https://cdn.discordapp.com/attachments/1002704631966736457/1097838276427141190/Choco.png?width=1216&height=684)
+![Normal](https://cdn.discordapp.com/attachments/1002704631966736457/1097827579190317086/ChocoPic.png?width=1216&height=680)
+![Cave](https://cdn.discordapp.com/attachments/1002704631966736457/1097838276427141190/Choco.png?width=1216&height=680)
 [Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097819544652873779/1Chocapic13V9.1.zip) / 
 [Файл настроек](https://cdn.discordapp.com/attachments/1002704631966736457/1097819545001005167/1Chocapic13V9.1.zip.txt)
 
