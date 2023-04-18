@@ -6,3 +6,7 @@
 ### Complementary [4.7.1]
 ![Complementary In Rain](https://cdn.discordapp.com/attachments/920817000618537020/1097817909256003714/2023-04-18_12.21.42.png)
 [Шейдер](https://cdn.discordapp.com/attachments/920817000618537020/1097817871754739773/1.5ComplementaryShadersv4.7.1.zip)
+### BSL [8.2.02]
+![BSL in rain](https://cdn.discordapp.com/attachments/1002704631966736457/1097818801757761586/2023-04-18_12.39.29.png)
+[Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097818802240110612/1BSL8.2.02.zip) /
+[Файл настроек](https://cdn.discordapp.com/attachments/1002704631966736457/1097818802655342642/1BSL8.2.02.zip.txt)
