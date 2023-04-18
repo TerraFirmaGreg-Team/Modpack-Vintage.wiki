@@ -1,8 +1,13 @@
 ## Шейдеры
-### Triliton's [IV8]
-![Trilitions In Rain](https://cdn.discordapp.com/attachments/920817000618537020/1097814564231458866/2023-04-18_12.17.55.png)
-![Normal](https://cdn.discordapp.com/attachments/1002704631966736457/1097829466614542386/Triliton.png)
-![Cave](https://cdn.discordapp.com/attachments/1002704631966736457/1097838280856326226/trilition.png)
+### 
+<details>
+    <summary>Triliton's [IV8]</summary> 
+
+![Trilitions In Rain](https://user-images.githubusercontent.com/55663835/232768694-48b37c39-b0b5-4aea-a966-d6be99462638.png)
+![Normal](https://user-images.githubusercontent.com/55663835/232769072-4613ea29-f833-48e1-854f-2dbb3fb3af3d.png)
+![Cave](https://user-images.githubusercontent.com/55663835/232769150-144db252-ef37-4e8f-ab8b-3996ba5895ee.png)
+</details>
+
 [Шейдер](https://cdn.discordapp.com/attachments/920817000618537020/1097817160316891217/2TrilitonslV8.zip) /
 [Файл настроек](https://cdn.discordapp.com/attachments/920817000618537020/1097817160853770392/2TrilitonslV8.zip.txt)
 
