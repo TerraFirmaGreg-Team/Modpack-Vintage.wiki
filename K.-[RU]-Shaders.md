@@ -25,25 +25,24 @@
 [Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097822693644050463/1Kappav3.1a.zip) /
 
 ### MakeUpUltraFast [8.8a]
-![Название in Rai](картинка)
+![Название in Rai](https://cdn.discordapp.com/attachments/1002704631966736457/1097824055010263101/2023-04-18_13.00.58.png)
 [Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097823502620426290/1MakeUpUltraFast8.8a.zip) 
 
 ### Nostalgia [v3.1]
-![Название in Rai](картинка)
+![Название in Rai](https://cdn.discordapp.com/attachments/1002704631966736457/1097824263270039552/2023-04-18_13.01.44.png)
 [Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097823502914031636/1Nostalgiav3.1.zip) /
 [Файл настроек](https://cdn.discordapp.com/attachments/1002704631966736457/1097823503237005372/1Nostalgiav3.1.zip.txt)
 
 ### projectLUMA [v1.32]
-![Название in Rai](картинка)
+![Название in Rai](https://cdn.discordapp.com/attachments/1002704631966736457/1097824457504083968/2023-04-18_13.02.35.png)
 [Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097823503555756092/1projectLUMAv1.32.zip)
 
 ### SildursEnchanced [v1.15][Fancy]
-![Название in Rai](картинка)
-[Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097823504096825434/1SildursEnhancedDefaultv1.15Fancy.zip) /
-[Файл настроек](Конфиг)
+![Название in Rai](https://cdn.discordapp.com/attachments/1002704631966736457/1097824642716151808/2023-04-18_13.03.20.png)
+[Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097823504096825434/1SildursEnhancedDefaultv1.15Fancy.zip)
 
 ### SildursVibrant [v1.50]
-![Название in Rai](картинка)
+![Название in Rai](https://cdn.discordapp.com/attachments/1002704631966736457/1097824874824736768/2023-04-18_13.04.14.png)
 [Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097823504449142884/1SildursVibrantShadersv1.50.zip) /
 [Файл настроек](https://cdn.discordapp.com/attachments/1002704631966736457/1097823504797274132/1SildursVibrantShadersv1.50.zip.txt)
 
