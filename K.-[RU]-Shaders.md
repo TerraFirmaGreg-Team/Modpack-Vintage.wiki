@@ -11,6 +11,6 @@
 [Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097818802240110612/1BSL8.2.02.zip) /
 [Файл настроек](https://cdn.discordapp.com/attachments/1002704631966736457/1097818802655342642/1BSL8.2.02.zip.txt)
 ### Chocapic13 [V9.1]
-![Chocapic13](https://cdn.discordapp.com/attachments/1002704631966736457/1097819545567232060/2023-04-18_12.42.30.png)
+![Chocapic13](https://media.discordapp.net/attachments/1002704631966736457/1097820094362562682/2023-04-18_12.42.30.png?width=1216&height=684)
 [Шейдер](https://cdn.discordapp.com/attachments/1002704631966736457/1097819544652873779/1Chocapic13V9.1.zip) / 
 [Файл настроек](https://cdn.discordapp.com/attachments/1002704631966736457/1097819545001005167/1Chocapic13V9.1.zip.txt)
