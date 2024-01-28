@@ -1,0 +1,544 @@
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link type="text/css" rel="stylesheet" href="resources/sheet.css">
+<style type="text/css">
+    .ritz .waffle a {
+        color: inherit;
+    }
+
+    .ritz .waffle .s0 {
+        border-bottom: 1px SOLID #000000;
+        border-right: 1px SOLID #000000;
+        background-color: #ffa500;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s5 {
+        border-left: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #ffffff;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s2 {
+        border-left: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #d3d3d3;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s6 {
+        border-left: none;
+        border-right: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #ffffff;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s3 {
+        border-bottom: 1px SOLID #000000;
+        border-right: 1px SOLID #000000;
+        background-color: #d3d3d3;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s4 {
+        border-bottom: 1px SOLID #000000;
+        border-right: 1px SOLID #000000;
+        background-color: #ffffff;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s7 {
+        border-left: none;
+        border-right: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #d3d3d3;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s1 {
+        border-bottom: 1px SOLID #000000;
+        border-right: 1px SOLID #000000;
+        background-color: #00ffff;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+</style>
+<div class="ritz grid-container" dir="ltr">
+    <table class="waffle" cellspacing="0" cellpadding="0">
+        <thead>
+            <tr>
+                <th class="row-header freezebar-origin-ltr"></th>
+                <th id="1441308590C0" style="width:174px;" class="column-headers-background">A</th>
+                <th id="1441308590C1" style="width:139px;" class="column-headers-background">B</th>
+                <th id="1441308590C2" style="width:139px;" class="column-headers-background">C</th>
+                <th id="1441308590C3" style="width:139px;" class="column-headers-background">D</th>
+                <th id="1441308590C4" style="width:139px;" class="column-headers-background">E</th>
+                <th id="1441308590C5" style="width:139px;" class="column-headers-background">F</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="height: 19px">
+                <th id="1441308590R0" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">1</div>
+                </th>
+                <td class="s0">Vein Name In Game</td>
+                <td class="s1">Fluid Name In Vein</td>
+                <td class="s1">Yield</td>
+                <td class="s1">Chance</td>
+                <td class="s1">Depletion Yield</td>
+                <td class="s1">Amount</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R1" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">2</div>
+                </th>
+                <td class="s2 softmerge">
+                    <div class="softmerge-inner" style="width:176px;left:-6px">Earth Fresh Water Deposit</div>
+                </td>
+                <td class="s3">fresh_water</td>
+                <td class="s3">50 -&gt; 400</td>
+                <td class="s3">100</td>
+                <td class="s3">15</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R2" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">3</div>
+                </th>
+                <td class="s4">Earth Heavy Oil Deposit</td>
+                <td class="s4">oil_heavy</td>
+                <td class="s4">100 -&gt; 200</td>
+                <td class="s4">100</td>
+                <td class="s4">20</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R3" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">4</div>
+                </th>
+                <td class="s3">Earth Lava Deposit</td>
+                <td class="s3">lava</td>
+                <td class="s3">25 -&gt; 100</td>
+                <td class="s3">100</td>
+                <td class="s3">15</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R4" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">5</div>
+                </th>
+                <td class="s4">Earth Light Oil Deposit</td>
+                <td class="s4">oil_light</td>
+                <td class="s4">175 -&gt; 300</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R5" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">6</div>
+                </th>
+                <td class="s3">Earth Natural Gas Deposit</td>
+                <td class="s3">natural_gas</td>
+                <td class="s3">100 -&gt; 175</td>
+                <td class="s3">100</td>
+                <td class="s3">20</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R6" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">7</div>
+                </th>
+                <td class="s4">Earth Oil Deposit</td>
+                <td class="s4">oil</td>
+                <td class="s4">175 -&gt; 300</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R7" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">8</div>
+                </th>
+                <td class="s3">Earth Raw Oil Deposit</td>
+                <td class="s3">oil_medium</td>
+                <td class="s3">200 -&gt; 300</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R8" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">9</div>
+                </th>
+                <td class="s4">Earth Salt Water Deposit</td>
+                <td class="s4">salt_water</td>
+                <td class="s4">50 -&gt; 75</td>
+                <td class="s4">100</td>
+                <td class="s4">15</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R9" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">10</div>
+                </th>
+                <td class="s3">Callisto Light Oil Deposit</td>
+                <td class="s3">oil_light</td>
+                <td class="s3">5 -&gt; 27</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R10" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">11</div>
+                </th>
+                <td class="s5 softmerge">
+                    <div class="softmerge-inner" style="width:179px;left:-9px">Callisto Medium Oil Deposit</div>
+                </td>
+                <td class="s4">oil_medium</td>
+                <td class="s4">5 -&gt; 27</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R11" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">12</div>
+                </th>
+                <td class="s2 softmerge">
+                    <div class="softmerge-inner" style="width:178px;left:-8px">Europa Crystalized Deposit</div>
+                </td>
+                <td class="s3">salt_fluid</td>
+                <td class="s3">5 -&gt; 27</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R12" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">13</div>
+                </th>
+                <td class="s6 softmerge">
+                    <div class="softmerge-inner" style="width:204px;left:-34px">Ganymede Infected Water Deposit</div>
+                </td>
+                <td class="s5 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">infected_water_fluid</div>
+                </td>
+                <td class="s4">5 -&gt; 27</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R13" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">14</div>
+                </th>
+                <td class="s3">Io Magma Deposit</td>
+                <td class="s3">magma_fluid</td>
+                <td class="s3">5 -&gt; 27</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R14" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">15</div>
+                </th>
+                <td class="s4">Jupiter Magma Deposit</td>
+                <td class="s4">magma_fluid</td>
+                <td class="s4">5 -&gt; 27</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R15" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">16</div>
+                </th>
+                <td class="s2 softmerge">
+                    <div class="softmerge-inner" style="width:175px;left:-5px">Mars Fresh Water Deposit</div>
+                </td>
+                <td class="s3">fresh_water</td>
+                <td class="s3">10 -&gt; 15</td>
+                <td class="s3">75</td>
+                <td class="s3">10</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R16" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">17</div>
+                </th>
+                <td class="s4">Mars Raw Oil Deposit</td>
+                <td class="s4">oil_medium</td>
+                <td class="s4">200 -&gt; 400</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R17" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">18</div>
+                </th>
+                <td class="s3">Mercury Helium Deposit</td>
+                <td class="s3">helium</td>
+                <td class="s3">5 -&gt; 15</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R18" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">19</div>
+                </th>
+                <td class="s5 softmerge">
+                    <div class="softmerge-inner" style="width:177px;left:-7px">Mercury Hydrogen Deposit</div>
+                </td>
+                <td class="s4">hydrogen</td>
+                <td class="s4">100 -&gt; 250</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1441308590R19" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">20</div>
+                </th>
+                <td class="s3">Mercury Oxygen Deposit</td>
+                <td class="s3">oxygen</td>
+                <td class="s3">400 -&gt; 900</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R20" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">21</div>
+                </th>
+                <td class="s4">Mercury Sodium Deposit</td>
+                <td class="s4">sodium_persulfate</td>
+                <td class="s4">150 -&gt; 200</td>
+                <td class="s4">50</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R21" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">22</div>
+                </th>
+                <td class="s2 softmerge">
+                    <div class="softmerge-inner" style="width:177px;left:-7px">Moon Fresh Water Deposit</div>
+                </td>
+                <td class="s3">fresh_water</td>
+                <td class="s3">1 -&gt; 5</td>
+                <td class="s3">25</td>
+                <td class="s3">4</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R22" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">23</div>
+                </th>
+                <td class="s4">Moon Helium-3 Deposit</td>
+                <td class="s4">helium_3</td>
+                <td class="s4">5 -&gt; 50</td>
+                <td class="s4">75</td>
+                <td class="s4">20</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R23" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">24</div>
+                </th>
+                <td class="s2 softmerge">
+                    <div class="softmerge-inner" style="width:175px;left:-5px">Neptune Nitrogen Deposit</div>
+                </td>
+                <td class="s3">nitrogen_fluid</td>
+                <td class="s3">5 -&gt; 27</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R24" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">25</div>
+                </th>
+                <td class="s6 softmerge">
+                    <div class="softmerge-inner" style="width:207px;left:-37px">Neptune Radioactive Water Deposit</div>
+                </td>
+                <td class="s5 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">radioactive_water_fluid</div>
+                </td>
+                <td class="s4">5 -&gt; 27</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R25" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">26</div>
+                </th>
+                <td class="s2 softmerge">
+                    <div class="softmerge-inner" style="width:179px;left:-9px">Triton Nitrogen Ice Deposit</div>
+                </td>
+                <td class="s3">nitrogen_ice_fluid</td>
+                <td class="s3">5 -&gt; 27</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R26" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">27</div>
+                </th>
+                <td class="s5 softmerge">
+                    <div class="softmerge-inner" style="width:176px;left:-6px">Saturn Glowstone Deposit</div>
+                </td>
+                <td class="s4">glowstone_fluid</td>
+                <td class="s4">5 -&gt; 27</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R27" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">28</div>
+                </th>
+                <td class="s7 softmerge">
+                    <div class="softmerge-inner" style="width:183px;left:-13px">Saturn Hydrocarbon Deposit</div>
+                </td>
+                <td class="s2 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">liquid_hydrocarbon_fluid</div>
+                </td>
+                <td class="s3">5 -&gt; 27</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R28" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">29</div>
+                </th>
+                <td class="s4">Saturn Methane Deposit</td>
+                <td class="s4">methane_fluid</td>
+                <td class="s4">5 -&gt; 27</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R29" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">30</div>
+                </th>
+                <td class="s3">Titan Methane Deposit</td>
+                <td class="s3">methane_fluid</td>
+                <td class="s3">5 -&gt; 27</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R30" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">31</div>
+                </th>
+                <td class="s5 softmerge">
+                    <div class="softmerge-inner" style="width:204px;left:-34px">Uranus Frozen Water Fluid Deposit</div>
+                </td>
+                <td class="s4">frozen_water_fluid</td>
+                <td class="s4">5 -&gt; 27</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R31" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">32</div>
+                </th>
+                <td class="s3">Venus Carbon Deposit</td>
+                <td class="s3">carbon</td>
+                <td class="s3">250 -&gt; 400</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R32" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">33</div>
+                </th>
+                <td class="s4">Venus Lava Deposit</td>
+                <td class="s4">lava</td>
+                <td class="s4">50 -&gt; 150</td>
+                <td class="s4">100</td>
+                <td class="s4">25</td>
+                <td class="s4">1</td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1441308590R33" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">34</div>
+                </th>
+                <td class="s3">Venus Oxygen Deposit</td>
+                <td class="s3">oxygen</td>
+                <td class="s3">200 -&gt; 400</td>
+                <td class="s3">100</td>
+                <td class="s3">25</td>
+                <td class="s3">1</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
