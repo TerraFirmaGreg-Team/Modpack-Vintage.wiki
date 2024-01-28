@@ -1,0 +1,4539 @@
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link type="text/css" rel="stylesheet" href="resources/sheet.css">
+<style type="text/css">
+    .ritz .waffle a {
+        color: inherit;
+    }
+
+    .ritz .waffle .s10 {
+        border-right: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #ffffff;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s11 {
+        border-left: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #ffffff;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s3 {
+        border-right: none;
+        background-color: #ffffff;
+    }
+
+    .ritz .waffle .s7 {
+        border-right: 1px SOLID #000000;
+        background-color: #ffffff;
+    }
+
+    .ritz .waffle .s0 {
+        border-bottom: 1px SOLID #000000;
+        border-right: 1px SOLID #000000;
+        background-color: #ffffff;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s12 {
+        border-right: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #d3d3d3;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s4 {
+        border-left: none;
+        border-right: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #00ffff;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s1 {
+        border-bottom: 1px SOLID #000000;
+        border-right: 1px SOLID #000000;
+        background-color: #00ffff;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s9 {
+        border-bottom: 1px SOLID #000000;
+        border-right: 1px SOLID #000000;
+        background-color: #008000;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s6 {
+        border-bottom: 1px SOLID #000000;
+        border-right: 1px SOLID #000000;
+        background-color: #ffa500;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s13 {
+        border-left: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #d3d3d3;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s8 {
+        border-bottom: 1px SOLID #000000;
+        border-right: 1px SOLID #000000;
+        background-color: #d3d3d3;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s14 {
+        border-left: none;
+        border-right: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #d3d3d3;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s5 {
+        border-left: none;
+        border-bottom: 1px SOLID #000000;
+        background-color: #00ffff;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+
+    .ritz .waffle .s2 {
+        border-bottom: 1px SOLID #000000;
+        border-right: 1px SOLID #000000;
+        background-color: #add8e6;
+        text-align: center;
+        color: #000000;
+        font-family: 'docs-Calibri', Arial;
+        font-size: 11pt;
+        vertical-align: bottom;
+        white-space: nowrap;
+        direction: ltr;
+        padding: 0px 3px 0px 3px;
+    }
+</style>
+<div class="ritz grid-container" dir="ltr">
+    <table class="waffle" cellspacing="0" cellpadding="0">
+        <thead>
+            <tr>
+                <th class="row-header freezebar-origin-ltr"></th>
+                <th id="1125154267C0" style="width:174px;" class="column-headers-background">A</th>
+                <th id="1125154267C1" style="width:139px;" class="column-headers-background">B</th>
+                <th id="1125154267C2" style="width:139px;" class="column-headers-background">C</th>
+                <th id="1125154267C3" style="width:139px;" class="column-headers-background">D</th>
+                <th id="1125154267C4" style="width:139px;" class="column-headers-background">E</th>
+                <th id="1125154267C5" style="width:60px;" class="column-headers-background">F</th>
+                <th id="1125154267C6" style="width:60px;" class="column-headers-background">G</th>
+                <th id="1125154267C7" style="width:60px;" class="column-headers-background">H</th>
+                <th id="1125154267C8" style="width:60px;" class="column-headers-background">I</th>
+                <th id="1125154267C9" style="width:174px;" class="column-headers-background">J</th>
+                <th id="1125154267C10" style="width:60px;" class="column-headers-background">K</th>
+                <th id="1125154267C11" style="width:60px;" class="column-headers-background">L</th>
+                <th id="1125154267C12" style="width:60px;" class="column-headers-background">M</th>
+                <th id="1125154267C13" style="width:60px;" class="column-headers-background">N</th>
+                <th id="1125154267C14" style="width:60px;" class="column-headers-background">O</th>
+                <th id="1125154267C15" style="width:60px;" class="column-headers-background">P</th>
+                <th id="1125154267C16" style="width:104px;" class="column-headers-background">Q</th>
+                <th id="1125154267C17" style="width:104px;" class="column-headers-background">R</th>
+                <th id="1125154267C18" style="width:104px;" class="column-headers-background">S</th>
+                <th id="1125154267C19" style="width:104px;" class="column-headers-background">T</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="height: 19px">
+                <th id="1125154267R0" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">1</div>
+                </th>
+                <td class="s0"></td>
+                <td class="s1" colspan="9">Vein Configuration</td>
+                <td class="s2" colspan="5">Stone Types</td>
+                <td class="s3"></td>
+                <td class="s4 softmerge">
+                    <div class="softmerge-inner" style="width:109px;left:-9px">Igneous Intrusive</div>
+                </td>
+                <td class="s5 softmerge">
+                    <div class="softmerge-inner" style="width:103px;left:-3px">Igneous Extrusive</div>
+                </td>
+                <td class="s1">Metamorphic</td>
+                <td class="s1">Sedimentary</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R1" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">2</div>
+                </th>
+                <td class="s6">Vein Name In Game</td>
+                <td class="s1">Primary</td>
+                <td class="s1">Secondary</td>
+                <td class="s1">Between</td>
+                <td class="s1">Sporadic</td>
+                <td class="s1">Weight</td>
+                <td class="s1">Density</td>
+                <td class="s1">Height</td>
+                <td class="s1">Radius</td>
+                <td class="s1">Surface Rock</td>
+                <td class="s1">II</td>
+                <td class="s1">IE</td>
+                <td class="s1">M</td>
+                <td class="s1">S</td>
+                <td class="s1">CS</td>
+                <td class="s7"></td>
+                <td class="s8">Granite</td>
+                <td class="s8">Basalt</td>
+                <td class="s8">Quartzite</td>
+                <td class="s8">Shale</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R2" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">3</div>
+                </th>
+                <td class="s8">Asteroids Bauxite Vein</td>
+                <td class="s8">bauxite</td>
+                <td class="s8">bauxite</td>
+                <td class="s8">ilmenite</td>
+                <td class="s8">bauxite</td>
+                <td class="s8">50</td>
+                <td class="s8">0,75</td>
+                <td class="s8">5-&gt;250</td>
+                <td class="s8">12x12</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s7"></td>
+                <td class="s0">Diorite</td>
+                <td class="s0">Andesite</td>
+                <td class="s0">Slate</td>
+                <td class="s0">Claystone</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R3" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">4</div>
+                </th>
+                <td class="s0">Asteroids Galena Vein</td>
+                <td class="s0">galena</td>
+                <td class="s0">galena</td>
+                <td class="s0">silver</td>
+                <td class="s0">lead</td>
+                <td class="s0">50</td>
+                <td class="s0">0,8</td>
+                <td class="s0">5-&gt;250</td>
+                <td class="s0">12x12</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s7"></td>
+                <td class="s8">Gabbro</td>
+                <td class="s8">Dacite</td>
+                <td class="s8">Phyllite</td>
+                <td class="s8">RockSalt</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R4" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">5</div>
+                </th>
+                <td class="s8">Asteroids Gems Vein</td>
+                <td class="s8">almandine</td>
+                <td class="s8">sapphire</td>
+                <td class="s8">green_sapphire</td>
+                <td class="s8">garnet_sand</td>
+                <td class="s8">50</td>
+                <td class="s8">0,7</td>
+                <td class="s8">5-&gt;250</td>
+                <td class="s8">12x12</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s7"></td>
+                <td class="s0">Rhyolite</td>
+                <td class="s0">Peridotite</td>
+                <td class="s0">Schist</td>
+                <td class="s0">Limestone</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R5" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">6</div>
+                </th>
+                <td class="s0">Asteroids Lapis Vein</td>
+                <td class="s0">lapis</td>
+                <td class="s0">sodalite</td>
+                <td class="s0">lazurite</td>
+                <td class="s0">calcite</td>
+                <td class="s0">50</td>
+                <td class="s0">0,75</td>
+                <td class="s0">5-&gt;250</td>
+                <td class="s0">12x12</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s7"></td>
+                <td class="s8">Breccia</td>
+                <td class="s8"></td>
+                <td class="s8">Gneiss</td>
+                <td class="s8">Conglomerate</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R6" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">7</div>
+                </th>
+                <td class="s8">Asteroids Pyrochlore Vein</td>
+                <td class="s8">pyrochlore</td>
+                <td class="s8">pitchblende</td>
+                <td class="s8">pyrochlore</td>
+                <td class="s8">pyrochlore</td>
+                <td class="s8">50</td>
+                <td class="s8">0,5</td>
+                <td class="s8">5-&gt;250</td>
+                <td class="s8">12x12</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s7"></td>
+                <td class="s0">Porphyry</td>
+                <td class="s0"></td>
+                <td class="s0">Marble</td>
+                <td class="s0">Dolomite</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R7" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">8</div>
+                </th>
+                <td class="s0">Asteroids Uraninite Vein</td>
+                <td class="s0">uraninite</td>
+                <td class="s0">pitchblende</td>
+                <td class="s0">thorium</td>
+                <td class="s0">lead</td>
+                <td class="s0">50</td>
+                <td class="s0">0,6</td>
+                <td class="s0">5-&gt;250</td>
+                <td class="s0">12x12</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s7"></td>
+                <td class="s8"></td>
+                <td class="s8"></td>
+                <td class="s8">Mudstone</td>
+                <td class="s8">Chert</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R8" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">9</div>
+                </th>
+                <td class="s8">Ceres Bentonite</td>
+                <td class="s8">bentonite</td>
+                <td class="s8">magnesite</td>
+                <td class="s8">olivine</td>
+                <td class="s8">glauconite_sand</td>
+                <td class="s8">80</td>
+                <td class="s8">0,35</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s7"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0">Catlinite</td>
+                <td class="s0">Chalk</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R9" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">10</div>
+                </th>
+                <td class="s0">Ceres Beryllium</td>
+                <td class="s0">beryllium</td>
+                <td class="s0">beryllium</td>
+                <td class="s0">emerald</td>
+                <td class="s0">thorium</td>
+                <td class="s0">30</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s7"></td>
+                <td class="s8"></td>
+                <td class="s8"></td>
+                <td class="s8">Novaculite</td>
+                <td class="s8">Sandstone</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R10" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">11</div>
+                </th>
+                <td class="s8">Ceres Brown Limonite</td>
+                <td class="s8">brown_limonite</td>
+                <td class="s8">yellow_limonite</td>
+                <td class="s8">banded_iron</td>
+                <td class="s8">malachite</td>
+                <td class="s8">120</td>
+                <td class="s8">0,35</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s7"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0">Soapstone</td>
+                <td class="s0">Siltstone</td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R11" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">12</div>
+                </th>
+                <td class="s0">Ceres Chalcopyrite</td>
+                <td class="s0">chalcopyrite</td>
+                <td class="s0">iron</td>
+                <td class="s0">pyrite</td>
+                <td class="s0">copper</td>
+                <td class="s0">80</td>
+                <td class="s0">0,35</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s7"></td>
+                <td class="s8"></td>
+                <td class="s8"></td>
+                <td class="s8">Komatiite</td>
+                <td class="s8"></td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R12" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">13</div>
+                </th>
+                <td class="s8">Ceres Grossular</td>
+                <td class="s8">grossular</td>
+                <td class="s8">spessartine</td>
+                <td class="s8">pyrolusite</td>
+                <td class="s8">tantalite</td>
+                <td class="s8">20</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R13" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">14</div>
+                </th>
+                <td class="s0">Ceres Magnetite</td>
+                <td class="s0">magnetite</td>
+                <td class="s10">magnetite</td>
+                <td class="s11 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s0">gold</td>
+                <td class="s0">160</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R14" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">15</div>
+                </th>
+                <td class="s8">Earth Apatite</td>
+                <td class="s8">apatite</td>
+                <td class="s12">apatite</td>
+                <td class="s13 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">tricalcium_phosphate</div>
+                </td>
+                <td class="s8">pyrochlore</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">20-&gt;100</td>
+                <td class="s8">14x32</td>
+                <td class="s8">apatite</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R15" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">16</div>
+                </th>
+                <td class="s0">Earth Banded Iron</td>
+                <td class="s0">brown_limonite</td>
+                <td class="s0">yellow_limonite</td>
+                <td class="s0">banded_iron</td>
+                <td class="s0">gold</td>
+                <td class="s0">75</td>
+                <td class="s0">0,2</td>
+                <td class="s0">15-&gt;110</td>
+                <td class="s0">17x32</td>
+                <td class="s0">banded_iron</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R16" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">17</div>
+                </th>
+                <td class="s8">Earth Bauxite</td>
+                <td class="s8">bauxite</td>
+                <td class="s8">ilmenite</td>
+                <td class="s8">aluminium</td>
+                <td class="s8">ilmenite</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">40-&gt;</td>
+                <td class="s8">14x32</td>
+                <td class="s8">aluminium</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R17" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">18</div>
+                </th>
+                <td class="s0">Earth Beryllium</td>
+                <td class="s0">beryllium</td>
+                <td class="s0">beryllium</td>
+                <td class="s0">emerald</td>
+                <td class="s0">thorium</td>
+                <td class="s0">20</td>
+                <td class="s0">0,25</td>
+                <td class="s0">15-&gt;100</td>
+                <td class="s0">14x32</td>
+                <td class="s0">emerald</td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R18" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">19</div>
+                </th>
+                <td class="s8">Earth Cassiterite</td>
+                <td class="s8">tin</td>
+                <td class="s8">bismuth</td>
+                <td class="s8">cassiterite</td>
+                <td class="s8">cassiterite</td>
+                <td class="s8">90</td>
+                <td class="s8">0,2</td>
+                <td class="s8">75-&gt;220</td>
+                <td class="s8">17x32</td>
+                <td class="s8">cassiterite</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 19px">
+                <th id="1125154267R19" style="height: 19px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 19px">20</div>
+                </th>
+                <td class="s0">Earth Certus Quartz</td>
+                <td class="s0">quartzite</td>
+                <td class="s0">certus_quartz</td>
+                <td class="s0">nether_quartz</td>
+                <td class="s0">barite</td>
+                <td class="s0">40</td>
+                <td class="s0">0,25</td>
+                <td class="s0">45-&gt;110</td>
+                <td class="s0">14x32</td>
+                <td class="s0">barite</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R20" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">21</div>
+                </th>
+                <td class="s8">Earth Coal</td>
+                <td class="s8">coal</td>
+                <td class="s8">coal</td>
+                <td class="s8">coal</td>
+                <td class="s8">coal</td>
+                <td class="s8">80</td>
+                <td class="s8">0,15</td>
+                <td class="s8">30-&gt;80</td>
+                <td class="s8">20x32</td>
+                <td class="s8">coal</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R21" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">22</div>
+                </th>
+                <td class="s0">Earth Realgar</td>
+                <td class="s0">chalcopyrite</td>
+                <td class="s0">zeolite</td>
+                <td class="s0">cassiterite</td>
+                <td class="s0">realgar</td>
+                <td class="s0">80</td>
+                <td class="s0">0,2</td>
+                <td class="s0">80-&gt;200</td>
+                <td class="s0">17x32</td>
+                <td class="s0">copper</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R22" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">23</div>
+                </th>
+                <td class="s8">Earth Copper</td>
+                <td class="s8">chalcopyrite</td>
+                <td class="s8">iron</td>
+                <td class="s8">pyrite</td>
+                <td class="s8">copper</td>
+                <td class="s8">80</td>
+                <td class="s8">0,2</td>
+                <td class="s8">15-&gt;135</td>
+                <td class="s8">17x32</td>
+                <td class="s8">copper</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R23" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">24</div>
+                </th>
+                <td class="s11 softmerge">
+                    <div class="softmerge-inner" style="width:176px;left:-6px">Earth Black Granite Sphere</div>
+                </td>
+                <td class="s0"> Black Granite </td>
+                <td class="s0"> Black Granite </td>
+                <td class="s0"> Black Granite </td>
+                <td class="s0"> Black Granite </td>
+                <td class="s0">15</td>
+                <td class="s0">1</td>
+                <td class="s0">10-&gt;40</td>
+                <td class="s0">10x40</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R24" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">25</div>
+                </th>
+                <td class="s8">Earth Red Granite Sphere</td>
+                <td class="s8"> Red Granite </td>
+                <td class="s8"> Red Granite </td>
+                <td class="s8"> Red Granite </td>
+                <td class="s8"> Red Granite </td>
+                <td class="s8">15</td>
+                <td class="s8">1</td>
+                <td class="s8">10-&gt;40</td>
+                <td class="s8">10x40</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R25" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">26</div>
+                </th>
+                <td class="s0">Earth Diamond</td>
+                <td class="s0">graphite</td>
+                <td class="s0">graphite</td>
+                <td class="s0">diamond</td>
+                <td class="s0">coal</td>
+                <td class="s0">45</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;135</td>
+                <td class="s0">14x32</td>
+                <td class="s0">graphite</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R26" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">27</div>
+                </th>
+                <td class="s8">Earth Galena</td>
+                <td class="s8">galena</td>
+                <td class="s8">galena</td>
+                <td class="s8">silver</td>
+                <td class="s8">lead</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;120</td>
+                <td class="s8">14x32</td>
+                <td class="s8">galena</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R27" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">28</div>
+                </th>
+                <td class="s0">Earth Cassiterite Sand</td>
+                <td class="s0">cassiterite_sand</td>
+                <td class="s0">garnet_sand</td>
+                <td class="s0">asbestos</td>
+                <td class="s0">diatomite</td>
+                <td class="s0">50</td>
+                <td class="s0">0,2</td>
+                <td class="s0">45-&gt;130</td>
+                <td class="s0">17x32</td>
+                <td class="s0">asbestos</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R28" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">29</div>
+                </th>
+                <td class="s8">Earth Garnet</td>
+                <td class="s8">garnet_red</td>
+                <td class="s8">garnet_yellow</td>
+                <td class="s8">amethyst</td>
+                <td class="s8">opal</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;45</td>
+                <td class="s8">14x16</td>
+                <td class="s8">garnet_red</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R29" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">30</div>
+                </th>
+                <td class="s0">Earth Glowstone</td>
+                <td class="s0">ruby</td>
+                <td class="s0">redstone</td>
+                <td class="s0">glowstone</td>
+                <td class="s0">cinnabar</td>
+                <td class="s0">60</td>
+                <td class="s0">0,2</td>
+                <td class="s0">15-&gt;125</td>
+                <td class="s0">12x18</td>
+                <td class="s0">glowstone</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R30" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">31</div>
+                </th>
+                <td class="s8">Earth Iron</td>
+                <td class="s8">brown_limonite</td>
+                <td class="s8">yellow_limonite</td>
+                <td class="s8">banded_iron</td>
+                <td class="s8">malachite</td>
+                <td class="s8">120</td>
+                <td class="s8">0,2</td>
+                <td class="s8">15-&gt;110</td>
+                <td class="s8">17x32</td>
+                <td class="s8">iron</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R31" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">32</div>
+                </th>
+                <td class="s0">Earth Lapis</td>
+                <td class="s0">lazurite</td>
+                <td class="s0">sodalite</td>
+                <td class="s0">lapis</td>
+                <td class="s0">calcite</td>
+                <td class="s0">40</td>
+                <td class="s0">0,25</td>
+                <td class="s0">20-&gt;140</td>
+                <td class="s0">14x32</td>
+                <td class="s0">lapis</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R32" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">33</div>
+                </th>
+                <td class="s8">Earth Lubricant</td>
+                <td class="s8">soapstone</td>
+                <td class="s8">talc</td>
+                <td class="s8">glauconite_sand</td>
+                <td class="s8">pentlandite</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">20-&gt;120</td>
+                <td class="s8">14x22</td>
+                <td class="s8">soapstone</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R33" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">34</div>
+                </th>
+                <td class="s0">Earth Magnetite</td>
+                <td class="s0">magnetite</td>
+                <td class="s10">magnetite</td>
+                <td class="s11 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s0">gold</td>
+                <td class="s0">80</td>
+                <td class="s0">0,15</td>
+                <td class="s0">70-&gt;140</td>
+                <td class="s0">20x32</td>
+                <td class="s0">magnetite</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R34" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">35</div>
+                </th>
+                <td class="s8">Earth Manganese</td>
+                <td class="s8">grossular</td>
+                <td class="s8">spessartine</td>
+                <td class="s8">pyrolusite</td>
+                <td class="s8">tantalite</td>
+                <td class="s8">20</td>
+                <td class="s8">0,25</td>
+                <td class="s8">20-&gt;120</td>
+                <td class="s8">14x32</td>
+                <td class="s8">pyrolusite</td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R35" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">36</div>
+                </th>
+                <td class="s0">Earth Mica</td>
+                <td class="s0">kyanite</td>
+                <td class="s0">mica</td>
+                <td class="s0">bauxite</td>
+                <td class="s0">pollucite</td>
+                <td class="s0">60</td>
+                <td class="s0">0,25</td>
+                <td class="s0">70-&gt;120</td>
+                <td class="s0">14x32</td>
+                <td class="s0">mica</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R36" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">37</div>
+                </th>
+                <td class="s12">Earth Mineral Sand</td>
+                <td class="s14 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">basaltic_mineral_sand</div>
+                </td>
+                <td class="s13 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">granitic_mineral_sand</div>
+                </td>
+                <td class="s8">fullers_earth</td>
+                <td class="s8">gypsum</td>
+                <td class="s8">80</td>
+                <td class="s12">0,2</td>
+                <td class="s13 softmerge">
+                    <div class="softmerge-inner" style="width:59px;left:-3px">120-&gt;150</div>
+                </td>
+                <td class="s8">17x24</td>
+                <td class="s8">basaltic_mineral_sand</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R37" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">38</div>
+                </th>
+                <td class="s0">Earth Molybdenum</td>
+                <td class="s0">wulfenite</td>
+                <td class="s0">molybdenite</td>
+                <td class="s0">molybdenum</td>
+                <td class="s0">powellite</td>
+                <td class="s0">10</td>
+                <td class="s0">0,15</td>
+                <td class="s0">10-&gt;120</td>
+                <td class="s0">14x32</td>
+                <td class="s0">molybdenite</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R38" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">39</div>
+                </th>
+                <td class="s8">Earth Monazite</td>
+                <td class="s8">bastnasite</td>
+                <td class="s8">bastnasite</td>
+                <td class="s8">monazite</td>
+                <td class="s8">neodymium</td>
+                <td class="s8">15</td>
+                <td class="s8">0,1</td>
+                <td class="s8">20-&gt;100</td>
+                <td class="s8">14x16</td>
+                <td class="s8">monazite</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R39" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">40</div>
+                </th>
+                <td class="s0">Earth Naquadah</td>
+                <td class="s0">naquadah</td>
+                <td class="s0">naquadah</td>
+                <td class="s0">naquadah</td>
+                <td class="s0">plutonium</td>
+                <td class="s0">20</td>
+                <td class="s0">0,05</td>
+                <td class="s0">5-&gt;75</td>
+                <td class="s0">10x16</td>
+                <td class="s0">naquadah</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R40" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">41</div>
+                </th>
+                <td class="s8">Earth Nickel</td>
+                <td class="s8">garnierite</td>
+                <td class="s8">nickel</td>
+                <td class="s8">cobaltite</td>
+                <td class="s8">pentlandite</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">12-&gt;135</td>
+                <td class="s8">14x32</td>
+                <td class="s8">nickel</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R41" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">42</div>
+                </th>
+                <td class="s0">Earth Oilsands</td>
+                <td class="s0">oilsands</td>
+                <td class="s0">oilsands</td>
+                <td class="s0">oilsands</td>
+                <td class="s0">oilsands</td>
+                <td class="s0">40</td>
+                <td class="s0">0,3</td>
+                <td class="s0">50-&gt;150</td>
+                <td class="s0">20x32</td>
+                <td class="s0">oilsands</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R42" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">43</div>
+                </th>
+                <td class="s8">Earth Olivine</td>
+                <td class="s8">bentonite</td>
+                <td class="s8">magnesite</td>
+                <td class="s8">olivine</td>
+                <td class="s8">glauconite_sand</td>
+                <td class="s8">15</td>
+                <td class="s8">0,25</td>
+                <td class="s8">15-&gt;95</td>
+                <td class="s8">14x32</td>
+                <td class="s8">olivine</td>
+                <td class="s9">X</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R43" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">44</div>
+                </th>
+                <td class="s0">Earth Pitchblende</td>
+                <td class="s0">pitchblende</td>
+                <td class="s0">pitchblende</td>
+                <td class="s0">uraninite</td>
+                <td class="s0">uraninite</td>
+                <td class="s0">15</td>
+                <td class="s0">0,1</td>
+                <td class="s0">10-&gt;130</td>
+                <td class="s0">7x16</td>
+                <td class="s0">uraninite</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R44" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">45</div>
+                </th>
+                <td class="s8">Earth Redstone</td>
+                <td class="s8">redstone</td>
+                <td class="s8">chromite</td>
+                <td class="s8">ruby</td>
+                <td class="s8">cinnabar</td>
+                <td class="s8">60</td>
+                <td class="s8">0,25</td>
+                <td class="s8">15-&gt;125</td>
+                <td class="s8">17x32</td>
+                <td class="s8">redstone</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R45" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">46</div>
+                </th>
+                <td class="s0">Earth Saltpeter</td>
+                <td class="s0">saltpeter</td>
+                <td class="s0">diatomite</td>
+                <td class="s0">electrotine</td>
+                <td class="s0">alunite</td>
+                <td class="s0">40</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;100</td>
+                <td class="s0">14x32</td>
+                <td class="s0">saltpeter</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R46" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">47</div>
+                </th>
+                <td class="s8">Earth Salts</td>
+                <td class="s8">rock_salt</td>
+                <td class="s8">salt</td>
+                <td class="s8">lepidolite</td>
+                <td class="s8">spodumene</td>
+                <td class="s8">50</td>
+                <td class="s8">0,1</td>
+                <td class="s8">70-&gt;190</td>
+                <td class="s8">17x32</td>
+                <td class="s8">salt</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R47" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">48</div>
+                </th>
+                <td class="s0">Earth Sapphire</td>
+                <td class="s0">almandine</td>
+                <td class="s0">pyrope</td>
+                <td class="s0">sapphire</td>
+                <td class="s0">green_sapphire</td>
+                <td class="s0">35</td>
+                <td class="s0">0,25</td>
+                <td class="s0">15-&gt;90</td>
+                <td class="s0">14x32</td>
+                <td class="s0">sapphire</td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R48" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">49</div>
+                </th>
+                <td class="s8">Earth Scheelite</td>
+                <td class="s8">scheelite</td>
+                <td class="s8">scheelite</td>
+                <td class="s8">tungstate</td>
+                <td class="s8">lithium</td>
+                <td class="s8">20</td>
+                <td class="s8">0,15</td>
+                <td class="s8">20-&gt;75</td>
+                <td class="s8">17x32</td>
+                <td class="s8">lithium</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R49" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">50</div>
+                </th>
+                <td class="s0">Earth Cooperite</td>
+                <td class="s0">bornite</td>
+                <td class="s0">cooperite</td>
+                <td class="s0">platinum</td>
+                <td class="s0">palladium</td>
+                <td class="s0">10</td>
+                <td class="s0">0,05</td>
+                <td class="s0">15-&gt;105</td>
+                <td class="s0">14x32</td>
+                <td class="s0">platinum</td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R50" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">51</div>
+                </th>
+                <td class="s8">Earth Sulfur</td>
+                <td class="s8">sulfur</td>
+                <td class="s8">sulfur</td>
+                <td class="s8">pyrite</td>
+                <td class="s8">sphalerite</td>
+                <td class="s8">75</td>
+                <td class="s8">0,35</td>
+                <td class="s8">10-&gt;115</td>
+                <td class="s8">17x32</td>
+                <td class="s8">sphalerite</td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R51" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">52</div>
+                </th>
+                <td class="s0">Earth Tetrahedrite</td>
+                <td class="s0">tetrahedrite</td>
+                <td class="s0">tetrahedrite</td>
+                <td class="s0">copper</td>
+                <td class="s0">stibnite</td>
+                <td class="s0">70</td>
+                <td class="s0">0,2</td>
+                <td class="s0">90-&gt;160</td>
+                <td class="s0">17x32</td>
+                <td class="s0">copper</td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R52" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">53</div>
+                </th>
+                <td class="s8">Earth Topaz</td>
+                <td class="s8">blue_topaz</td>
+                <td class="s8">topaz</td>
+                <td class="s8">chalcocite</td>
+                <td class="s8">bornite</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">40-&gt;120</td>
+                <td class="s8">14x32</td>
+                <td class="s8">chalcocite</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R53" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">54</div>
+                </th>
+                <td class="s0">Earth Trona</td>
+                <td class="s0">soapstone</td>
+                <td class="s0">trona</td>
+                <td class="s0">glauconite_sand</td>
+                <td class="s0">pentlandite</td>
+                <td class="s0">20</td>
+                <td class="s0">0,3</td>
+                <td class="s0">20-&gt;120</td>
+                <td class="s0">14x32</td>
+                <td class="s0">trona</td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R54" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">55</div>
+                </th>
+                <td class="s8">Eris Beryllium</td>
+                <td class="s8">beryllium</td>
+                <td class="s8">beryllium</td>
+                <td class="s8">emerald</td>
+                <td class="s8">thorium</td>
+                <td class="s8">30</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R55" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">56</div>
+                </th>
+                <td class="s0">Eris Cadmium</td>
+                <td class="s0">cadmium</td>
+                <td class="s0">caesium</td>
+                <td class="s0">lanthanum</td>
+                <td class="s0">cerium</td>
+                <td class="s0">40</td>
+                <td class="s0">0,05</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R56" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">57</div>
+                </th>
+                <td class="s8">Eris Cassiterite</td>
+                <td class="s8">cassiterite</td>
+                <td class="s8">garnet_sand</td>
+                <td class="s8">asbestos</td>
+                <td class="s8">diatomite</td>
+                <td class="s8">50</td>
+                <td class="s8">0,35</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R57" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">58</div>
+                </th>
+                <td class="s0">Eris Grossular</td>
+                <td class="s0">grossular</td>
+                <td class="s0">spessartine</td>
+                <td class="s0">pyrolusite</td>
+                <td class="s0">tantalite</td>
+                <td class="s0">20</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R58" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">59</div>
+                </th>
+                <td class="s8">Eris Nether Quartz</td>
+                <td class="s8">nether_quartz</td>
+                <td class="s8">nether_quartz</td>
+                <td class="s8">nether_quartz</td>
+                <td class="s8">quartzite</td>
+                <td class="s8">80</td>
+                <td class="s8">0,45</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R59" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">60</div>
+                </th>
+                <td class="s0">Eris Pitchblende</td>
+                <td class="s0">pitchblende</td>
+                <td class="s0">pitchblende</td>
+                <td class="s0">uraninite</td>
+                <td class="s0">uraninite</td>
+                <td class="s0">40</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R60" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">61</div>
+                </th>
+                <td class="s8">Eris Plutonium</td>
+                <td class="s8">plutonium</td>
+                <td class="s8">garnet_red</td>
+                <td class="s8">garnet_yellow</td>
+                <td class="s8">borax</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R61" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">62</div>
+                </th>
+                <td class="s0">Eris Quartzite</td>
+                <td class="s0">quartzite</td>
+                <td class="s0">barite</td>
+                <td class="s0">certus_quartz</td>
+                <td class="s0">certus_quartz</td>
+                <td class="s0">20</td>
+                <td class="s0">0,35</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R62" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">63</div>
+                </th>
+                <td class="s8">Eris Redstone</td>
+                <td class="s8">redstone</td>
+                <td class="s8">redstone</td>
+                <td class="s8">ruby</td>
+                <td class="s8">cinnabar</td>
+                <td class="s8">60</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R63" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">64</div>
+                </th>
+                <td class="s0">Eris Saltpeter</td>
+                <td class="s0">saltpeter</td>
+                <td class="s0">diatomite</td>
+                <td class="s0">electrotine</td>
+                <td class="s0">alunite</td>
+                <td class="s0">40</td>
+                <td class="s0">0,3</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R64" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">65</div>
+                </th>
+                <td class="s8">Eris Samarium</td>
+                <td class="s8">samarium</td>
+                <td class="s8">neodymium</td>
+                <td class="s8">tantalite</td>
+                <td class="s8">tantalite</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R65" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">66</div>
+                </th>
+                <td class="s0">Eris Sulfur</td>
+                <td class="s0">sulfur</td>
+                <td class="s0">sulfur</td>
+                <td class="s0">pyrite</td>
+                <td class="s0">sphalerite</td>
+                <td class="s0">100</td>
+                <td class="s0">0,4</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R66" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">67</div>
+                </th>
+                <td class="s8">Eris Tetrahedrite</td>
+                <td class="s8">tetrahedrite</td>
+                <td class="s8">tetrahedrite</td>
+                <td class="s8">copper</td>
+                <td class="s8">stibnite</td>
+                <td class="s8">70</td>
+                <td class="s8">0,3</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R67" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">68</div>
+                </th>
+                <td class="s0">Callisto Bastnasite</td>
+                <td class="s0">bastnasite</td>
+                <td class="s0">bastnasite</td>
+                <td class="s0">monazite</td>
+                <td class="s0">neodymium</td>
+                <td class="s0">30</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R68" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">69</div>
+                </th>
+                <td class="s8">Callisto Ilmenite</td>
+                <td class="s8">ilmenite</td>
+                <td class="s8">chromite</td>
+                <td class="s8">uvarovite</td>
+                <td class="s8">perlite</td>
+                <td class="s8">20</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R69" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">70</div>
+                </th>
+                <td class="s0">Callisto Platinum</td>
+                <td class="s0">platinum</td>
+                <td class="s0">chromite</td>
+                <td class="s0">cooperite</td>
+                <td class="s0">palladium</td>
+                <td class="s0">10</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R70" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">71</div>
+                </th>
+                <td class="s8">Callisto Scheelite</td>
+                <td class="s8">scheelite</td>
+                <td class="s8">scheelite</td>
+                <td class="s8">tungstate</td>
+                <td class="s8">lithium</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R71" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">72</div>
+                </th>
+                <td class="s0">Callisto Uranium 238</td>
+                <td class="s0">uraninite</td>
+                <td class="s0">plutonium</td>
+                <td class="s0">thorium</td>
+                <td class="s0">thorium</td>
+                <td class="s0">10</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R72" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">73</div>
+                </th>
+                <td class="s12">Europa Basaltic Mineral</td>
+                <td class="s14 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">basaltic_mineral_sand</div>
+                </td>
+                <td class="s13 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">granitic_mineral_sand</div>
+                </td>
+                <td class="s8">fullers_earth</td>
+                <td class="s8">gypsum</td>
+                <td class="s8">80</td>
+                <td class="s8">0,35</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R73" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">74</div>
+                </th>
+                <td class="s0">Europa Cassiterite</td>
+                <td class="s0">cassiterite_sand</td>
+                <td class="s0">garnet_sand</td>
+                <td class="s0">asbestos</td>
+                <td class="s0">diatomite</td>
+                <td class="s0">80</td>
+                <td class="s0">0,35</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R74" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">75</div>
+                </th>
+                <td class="s8">Europa Chrome</td>
+                <td class="s8">chromite</td>
+                <td class="s8">tungstate</td>
+                <td class="s8">molybdenum</td>
+                <td class="s8">manganese</td>
+                <td class="s8">5</td>
+                <td class="s8">0,15</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R75" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">76</div>
+                </th>
+                <td class="s0">Europa Magnesite</td>
+                <td class="s0">magnesite</td>
+                <td class="s0">banded_iron</td>
+                <td class="s0">sulfur</td>
+                <td class="s0">opal</td>
+                <td class="s0">110</td>
+                <td class="s0">0,55</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R76" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">77</div>
+                </th>
+                <td class="s13 softmerge">
+                    <div class="softmerge-inner" style="width:176px;left:-6px">Ganymede Brown Limonite</div>
+                </td>
+                <td class="s8">brown_limonite</td>
+                <td class="s8">yellow_limonite</td>
+                <td class="s8">banded_iron</td>
+                <td class="s8">malachite</td>
+                <td class="s8">120</td>
+                <td class="s8">0,35</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R77" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">78</div>
+                </th>
+                <td class="s0">Ganymede Chalcopyrite</td>
+                <td class="s0">chalcopyrite</td>
+                <td class="s0">iron</td>
+                <td class="s0">pyrite</td>
+                <td class="s0">copper</td>
+                <td class="s0">80</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R78" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">79</div>
+                </th>
+                <td class="s8">Ganymede Ilmenite</td>
+                <td class="s8">ilmenite</td>
+                <td class="s8">chromite</td>
+                <td class="s8">uvarovite</td>
+                <td class="s8">perlite</td>
+                <td class="s8">16</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R79" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">80</div>
+                </th>
+                <td class="s0">Ganymede Magnetite</td>
+                <td class="s0">magnetite</td>
+                <td class="s10">magnetite</td>
+                <td class="s11 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s0">gold</td>
+                <td class="s0">160</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R80" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">81</div>
+                </th>
+                <td class="s8">Ganymede Platinum</td>
+                <td class="s8">platinum</td>
+                <td class="s8">chromite</td>
+                <td class="s8">cooperite</td>
+                <td class="s8">palladium</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R81" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">82</div>
+                </th>
+                <td class="s0">Genymede Scheelite</td>
+                <td class="s0">scheelite</td>
+                <td class="s0">scheelite</td>
+                <td class="s0">tungstate</td>
+                <td class="s0">lithium</td>
+                <td class="s0">10</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R82" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">83</div>
+                </th>
+                <td class="s8">Ganymede Uranium 238</td>
+                <td class="s8">uraninite</td>
+                <td class="s8">plutonium</td>
+                <td class="s8">thorium</td>
+                <td class="s8">thorium</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R83" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">84</div>
+                </th>
+                <td class="s0">IO Grossular</td>
+                <td class="s0">grossular</td>
+                <td class="s0">spessartine</td>
+                <td class="s0">pyrolusite</td>
+                <td class="s0">tantalite</td>
+                <td class="s0">20</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R84" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">85</div>
+                </th>
+                <td class="s8">IO Magnetite</td>
+                <td class="s8">magnetite</td>
+                <td class="s8">magnetite</td>
+                <td class="s12">iron</td>
+                <td class="s13 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s8">160</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R85" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">86</div>
+                </th>
+                <td class="s0">IO Platinum</td>
+                <td class="s0">platinum</td>
+                <td class="s0">chromite</td>
+                <td class="s0">cooperite</td>
+                <td class="s0">palladium</td>
+                <td class="s0">20</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R86" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">87</div>
+                </th>
+                <td class="s8">IO Pyrolusite</td>
+                <td class="s8">pyrolusite</td>
+                <td class="s8">apatite</td>
+                <td class="s8">tantalite</td>
+                <td class="s8">pyrochlore</td>
+                <td class="s8">10</td>
+                <td class="s8">0,45</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R87" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">88</div>
+                </th>
+                <td class="s0">IO Tin</td>
+                <td class="s0">tin</td>
+                <td class="s0">tin</td>
+                <td class="s0">cassiterite</td>
+                <td class="s0">tin</td>
+                <td class="s0">50</td>
+                <td class="s0">0,45</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R88" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">89</div>
+                </th>
+                <td class="s8">IO Uranium 238</td>
+                <td class="s8">uraninite</td>
+                <td class="s8">plutonium</td>
+                <td class="s8">thorium</td>
+                <td class="s8">thorium</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R89" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">90</div>
+                </th>
+                <td class="s0">Deimos Bastnasite</td>
+                <td class="s0">bastnasite</td>
+                <td class="s0">bastnasite</td>
+                <td class="s0">monazite</td>
+                <td class="s0">neodymium</td>
+                <td class="s0">30</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R90" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">91</div>
+                </th>
+                <td class="s8">Deimos Garnierite</td>
+                <td class="s8">garnierite</td>
+                <td class="s8">nickel</td>
+                <td class="s8">cobaltite</td>
+                <td class="s8">pentlandite</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R91" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">92</div>
+                </th>
+                <td class="s0">Deimos Magnetite</td>
+                <td class="s0">magnetite</td>
+                <td class="s0">magnetite</td>
+                <td class="s10">iron</td>
+                <td class="s11 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s0">160</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R92" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">93</div>
+                </th>
+                <td class="s8">Deimos Scheelite</td>
+                <td class="s8">scheelite</td>
+                <td class="s8">scheelite</td>
+                <td class="s8">tungstate</td>
+                <td class="s8">lithium</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R93" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">94</div>
+                </th>
+                <td class="s0">Deimos Tetrahedrite</td>
+                <td class="s0">tetrahedrite</td>
+                <td class="s0">tetrahedrite</td>
+                <td class="s0">copper</td>
+                <td class="s0">stibnite</td>
+                <td class="s0">70</td>
+                <td class="s0">0,35</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R94" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">95</div>
+                </th>
+                <td class="s8">Mars Bauxite Vein</td>
+                <td class="s8">bauxite</td>
+                <td class="s8">bauxite</td>
+                <td class="s8">ilmenite</td>
+                <td class="s8">bauxite</td>
+                <td class="s8">50</td>
+                <td class="s8">0,75</td>
+                <td class="s8">5-&gt;60</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R95" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">96</div>
+                </th>
+                <td class="s0">Mars Magnetite Vein</td>
+                <td class="s0">magnetite</td>
+                <td class="s10">desh</td>
+                <td class="s11 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s0">iron</td>
+                <td class="s0">80</td>
+                <td class="s0">0,75</td>
+                <td class="s0">5-&gt;60</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R96" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">97</div>
+                </th>
+                <td class="s8">Mars Manganese Vein</td>
+                <td class="s8">pyrolusite</td>
+                <td class="s8">desh</td>
+                <td class="s8">grossular</td>
+                <td class="s8">spessartine</td>
+                <td class="s8">40</td>
+                <td class="s8">0,4</td>
+                <td class="s8">5-&gt;60</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R97" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">98</div>
+                </th>
+                <td class="s0">Mars Salt Vein</td>
+                <td class="s0">salt</td>
+                <td class="s0">rock_salt</td>
+                <td class="s0">spodumene</td>
+                <td class="s0">lepidolite</td>
+                <td class="s0">40</td>
+                <td class="s0">0,8</td>
+                <td class="s0">5-&gt;60</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R98" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">99</div>
+                </th>
+                <td class="s8">Mars Tungstate Vein</td>
+                <td class="s8">tungstate</td>
+                <td class="s8">scheelite</td>
+                <td class="s8">lepidolite</td>
+                <td class="s8">lithium</td>
+                <td class="s8">40</td>
+                <td class="s8">0,6</td>
+                <td class="s8">5-&gt;60</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R99" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">100</div>
+                </th>
+                <td class="s0">Phobos Garnierite</td>
+                <td class="s0">garnierite</td>
+                <td class="s0">nickel</td>
+                <td class="s0">cobaltite</td>
+                <td class="s0">pentlandite</td>
+                <td class="s0">40</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R100" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">101</div>
+                </th>
+                <td class="s8">Phobos Graphite</td>
+                <td class="s8">graphite</td>
+                <td class="s8">graphite</td>
+                <td class="s8">diamond</td>
+                <td class="s8">coal</td>
+                <td class="s8">40</td>
+                <td class="s8">0,15</td>
+                <td class="s8">5-&gt;25</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R101" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">102</div>
+                </th>
+                <td class="s0">Phobos Magnetite</td>
+                <td class="s0">magnetite</td>
+                <td class="s10">magnetite</td>
+                <td class="s11 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s0">gold</td>
+                <td class="s0">160</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R102" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">103</div>
+                </th>
+                <td class="s8">Phobos Sulfur</td>
+                <td class="s8">sulfur</td>
+                <td class="s8">sulfur</td>
+                <td class="s8">pyrite</td>
+                <td class="s8">sphalerite</td>
+                <td class="s8">100</td>
+                <td class="s8">0,45</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R103" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">104</div>
+                </th>
+                <td class="s0">Phobos Wulfenite</td>
+                <td class="s0">wulfenite</td>
+                <td class="s0">molybdenite</td>
+                <td class="s0">molybdenum</td>
+                <td class="s0">powellite</td>
+                <td class="s0">5</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">7x16</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R104" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">105</div>
+                </th>
+                <td class="s8">Mercury Barite Vein</td>
+                <td class="s8">barite</td>
+                <td class="s8">quartzite</td>
+                <td class="s8">barite</td>
+                <td class="s8">quartzite</td>
+                <td class="s8">50</td>
+                <td class="s8">0,75</td>
+                <td class="s8">5-&gt;45</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R105" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">106</div>
+                </th>
+                <td class="s0">Mercury Chalcopyrite Vein</td>
+                <td class="s0">chalcopyrite</td>
+                <td class="s0">pyrite</td>
+                <td class="s0">iron</td>
+                <td class="s0">copper</td>
+                <td class="s0">50</td>
+                <td class="s0">0,6</td>
+                <td class="s0">5-&gt;45</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R106" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">107</div>
+                </th>
+                <td class="s8">Mercury Magnetite Vein</td>
+                <td class="s12">magnetite</td>
+                <td class="s14 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s13 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s8">iron</td>
+                <td class="s8">50</td>
+                <td class="s8">0,55</td>
+                <td class="s8">5-&gt;45</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R107" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">108</div>
+                </th>
+                <td class="s0">Mercury Naquadah Vein</td>
+                <td class="s0">naquadah</td>
+                <td class="s0">naquadah</td>
+                <td class="s0">naquadah</td>
+                <td class="s0">naquadah</td>
+                <td class="s0">10</td>
+                <td class="s0">0,2</td>
+                <td class="s0">5-&gt;45</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R108" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">109</div>
+                </th>
+                <td class="s8">Mercury Barite Vein</td>
+                <td class="s8">nickel</td>
+                <td class="s8">garnierite</td>
+                <td class="s8">cobaltite</td>
+                <td class="s8">pentlandite</td>
+                <td class="s8">60</td>
+                <td class="s8">0,6</td>
+                <td class="s8">5-&gt;45</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R109" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">110</div>
+                </th>
+                <td class="s0">Mercury Niobium Vein</td>
+                <td class="s0">tantalite</td>
+                <td class="s0">pyrochlore</td>
+                <td class="s0">quartzite</td>
+                <td class="s0">pyrochlore</td>
+                <td class="s0">50</td>
+                <td class="s0">0,45</td>
+                <td class="s0">5-&gt;45</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R110" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">111</div>
+                </th>
+                <td class="s8">Mercury Olivine Vein</td>
+                <td class="s8">magnesite</td>
+                <td class="s8">soapstone</td>
+                <td class="s8">olivine</td>
+                <td class="s8">soapstone</td>
+                <td class="s8">50</td>
+                <td class="s8">0,35</td>
+                <td class="s8">5-&gt;45</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R111" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">112</div>
+                </th>
+                <td class="s0">Mercury Quartzite Vein</td>
+                <td class="s0">quartzite</td>
+                <td class="s0">certus_quartz</td>
+                <td class="s0">barite</td>
+                <td class="s0">certus_quartz</td>
+                <td class="s0">60</td>
+                <td class="s0">0,55</td>
+                <td class="s0">5-&gt;45</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R112" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">113</div>
+                </th>
+                <td class="s8">Mercury Tin Vein</td>
+                <td class="s8">tin</td>
+                <td class="s8">cassiterite</td>
+                <td class="s8">apatite</td>
+                <td class="s8">apatite</td>
+                <td class="s8">65</td>
+                <td class="s8">0,3</td>
+                <td class="s8">5-&gt;45</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R113" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">114</div>
+                </th>
+                <td class="s0">Mercury Tungstate Vein</td>
+                <td class="s0">tungstate</td>
+                <td class="s0">scheelite</td>
+                <td class="s0">molybdenite</td>
+                <td class="s0">lead</td>
+                <td class="s0">50</td>
+                <td class="s0">0,35</td>
+                <td class="s0">5-&gt;45</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R114" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">115</div>
+                </th>
+                <td class="s8">Mercury Uranium Vein</td>
+                <td class="s8">pitchblende</td>
+                <td class="s8">pitchblende</td>
+                <td class="s8">pitchblende</td>
+                <td class="s8">pitchblende</td>
+                <td class="s8">10</td>
+                <td class="s8">0,1</td>
+                <td class="s8">5-&gt;45</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R115" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">116</div>
+                </th>
+                <td class="s0">Moon Barite Vein</td>
+                <td class="s0">barite</td>
+                <td class="s0">quartzite</td>
+                <td class="s0">barite</td>
+                <td class="s0">quartzite</td>
+                <td class="s0">50</td>
+                <td class="s0">0,1</td>
+                <td class="s0">5-&gt;90</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R116" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">117</div>
+                </th>
+                <td class="s8">Moon Mica Vein</td>
+                <td class="s8">mica</td>
+                <td class="s8">asbestos</td>
+                <td class="s8">zeolite</td>
+                <td class="s8">mica</td>
+                <td class="s8">30</td>
+                <td class="s8">0,1</td>
+                <td class="s8">5-&gt;90</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R117" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">118</div>
+                </th>
+                <td class="s0">Triton Bastnasite</td>
+                <td class="s0">bastnasite</td>
+                <td class="s0">bastnasite</td>
+                <td class="s0">monazite</td>
+                <td class="s0">neodymium</td>
+                <td class="s0">30</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R118" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">119</div>
+                </th>
+                <td class="s8">Triton Galena</td>
+                <td class="s8">galena</td>
+                <td class="s8">galena</td>
+                <td class="s8">silver</td>
+                <td class="s8">lead</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R119" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">120</div>
+                </th>
+                <td class="s0">Triton Garnierite</td>
+                <td class="s0">garnierite</td>
+                <td class="s0">nickel</td>
+                <td class="s0">cobaltite</td>
+                <td class="s0">pentlandite</td>
+                <td class="s0">40</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R120" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">121</div>
+                </th>
+                <td class="s8">Triton Grossular</td>
+                <td class="s8">grossular</td>
+                <td class="s8">spessartine</td>
+                <td class="s8">pyrolusite</td>
+                <td class="s8">tantalite</td>
+                <td class="s8">20</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R121" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">122</div>
+                </th>
+                <td class="s0">Triton Magnetite</td>
+                <td class="s0">magnetite</td>
+                <td class="s10">magnetite</td>
+                <td class="s11 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s0">gold</td>
+                <td class="s0">160</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R122" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">123</div>
+                </th>
+                <td class="s8">Triton Niobium</td>
+                <td class="s8">niobium</td>
+                <td class="s8">yttrium</td>
+                <td class="s8">gallium</td>
+                <td class="s8">gallium</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R123" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">124</div>
+                </th>
+                <td class="s0">Triton Scheelite</td>
+                <td class="s0">scheelite</td>
+                <td class="s0">scheelite</td>
+                <td class="s0">tungstate</td>
+                <td class="s0">lithium</td>
+                <td class="s0">10</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R124" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">125</div>
+                </th>
+                <td class="s8">Triton Thorium</td>
+                <td class="s8">thorium</td>
+                <td class="s8">uranium</td>
+                <td class="s8">plutonium</td>
+                <td class="s8">uranium_235</td>
+                <td class="s8">60</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R125" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">126</div>
+                </th>
+                <td class="s0">Triton Tungsten</td>
+                <td class="s0">tungsten</td>
+                <td class="s0">silicon</td>
+                <td class="s0">iron</td>
+                <td class="s0">banded_iron</td>
+                <td class="s0">10</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R126" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">127</div>
+                </th>
+                <td class="s8">Pluto Beryllium</td>
+                <td class="s8">beryllium</td>
+                <td class="s8">beryllium</td>
+                <td class="s8">emerald</td>
+                <td class="s8">thorium</td>
+                <td class="s8">30</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R127" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">128</div>
+                </th>
+                <td class="s0">Pluto Brown Limonite</td>
+                <td class="s0">brown_limonite</td>
+                <td class="s0">yellow_limonite</td>
+                <td class="s0">banded_iron</td>
+                <td class="s0">malachite</td>
+                <td class="s0">120</td>
+                <td class="s0">0,35</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R128" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">129</div>
+                </th>
+                <td class="s8">Pluto Graphite</td>
+                <td class="s8">graphite</td>
+                <td class="s8">graphite</td>
+                <td class="s8">diamond</td>
+                <td class="s8">coal</td>
+                <td class="s8">40</td>
+                <td class="s8">0,15</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R129" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">130</div>
+                </th>
+                <td class="s0">Pluto Ilmenite</td>
+                <td class="s0">ilmenite</td>
+                <td class="s0">chromite</td>
+                <td class="s0">uvarovite</td>
+                <td class="s0">perlite</td>
+                <td class="s0">16</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R130" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">131</div>
+                </th>
+                <td class="s8">Pluto Magnetite</td>
+                <td class="s8">magnetite</td>
+                <td class="s12">magnetite</td>
+                <td class="s13 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s8">gold</td>
+                <td class="s8">160</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R131" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">132</div>
+                </th>
+                <td class="s0">Pluto Naquadah</td>
+                <td class="s0">naquadah</td>
+                <td class="s0">naquadah</td>
+                <td class="s0">naquadah</td>
+                <td class="s0">naquadah_enriched</td>
+                <td class="s0">30</td>
+                <td class="s0">0,45</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R132" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">133</div>
+                </th>
+                <td class="s8">Pluto Platinum</td>
+                <td class="s8">platinum</td>
+                <td class="s8">chrome</td>
+                <td class="s8">cooperite</td>
+                <td class="s8">palladium</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R133" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">134</div>
+                </th>
+                <td class="s0">Pluto Plutonium</td>
+                <td class="s0">plutonium</td>
+                <td class="s0">garnet_yellow</td>
+                <td class="s0">garnet_red</td>
+                <td class="s0">borax</td>
+                <td class="s0">40</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R134" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">135</div>
+                </th>
+                <td class="s8">Pluto Scheelite</td>
+                <td class="s8">scheelite</td>
+                <td class="s8">scheelite</td>
+                <td class="s8">tungstate</td>
+                <td class="s8">lithium</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R135" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">136</div>
+                </th>
+                <td class="s0">Pluto Wulfenite</td>
+                <td class="s0">wulfenite</td>
+                <td class="s0">molybdenite</td>
+                <td class="s0">molybdenum</td>
+                <td class="s0">powellite</td>
+                <td class="s0">5</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R136" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">137</div>
+                </th>
+                <td class="s8">Iapetus Electrotine</td>
+                <td class="s8">opal</td>
+                <td class="s8">electrotine</td>
+                <td class="s8">quartzite</td>
+                <td class="s8">spessartine</td>
+                <td class="s8">40</td>
+                <td class="s8">0,15</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R137" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">138</div>
+                </th>
+                <td class="s0">Iapetus Magnetite</td>
+                <td class="s0">magnetite</td>
+                <td class="s10">magnetite</td>
+                <td class="s11 softmerge">
+                    <div class="softmerge-inner" style="width:138px;left:-3px">vanadium_magnetite</div>
+                </td>
+                <td class="s0">gold</td>
+                <td class="s0">160</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R138" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">139</div>
+                </th>
+                <td class="s8">Iapetus Pitchblende</td>
+                <td class="s8">pitchblende</td>
+                <td class="s8">pitchblende</td>
+                <td class="s8">uraninite</td>
+                <td class="s8">uraninite</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R139" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">140</div>
+                </th>
+                <td class="s0">Iapetus Vanadium</td>
+                <td class="s0">vanadium</td>
+                <td class="s0">magnetite</td>
+                <td class="s0">gold</td>
+                <td class="s0">chrome</td>
+                <td class="s0">60</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R140" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">141</div>
+                </th>
+                <td class="s8">Rhea Desh</td>
+                <td class="s8">Block Of Desh</td>
+                <td class="s8">Block Of Desh</td>
+                <td class="s8">scheelite</td>
+                <td class="s8">tungstate</td>
+                <td class="s8">30</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R141" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">142</div>
+                </th>
+                <td class="s0">Rhea Graphite</td>
+                <td class="s0">graphite</td>
+                <td class="s0">graphite</td>
+                <td class="s0">diamond</td>
+                <td class="s0">coal</td>
+                <td class="s0">40</td>
+                <td class="s0">0,15</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R142" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">143</div>
+                </th>
+                <td class="s8">Rhea Ilmenite</td>
+                <td class="s8">ilmenite</td>
+                <td class="s8">chromite</td>
+                <td class="s8">uvarovite</td>
+                <td class="s8">perlite</td>
+                <td class="s8">16</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R143" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">144</div>
+                </th>
+                <td class="s0">Rhea Nickel-Iridium</td>
+                <td class="s0">nickel</td>
+                <td class="s0">iridium</td>
+                <td class="s0">palladium</td>
+                <td class="s0">nickel</td>
+                <td class="s0">10</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R144" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">145</div>
+                </th>
+                <td class="s8">Rhea Nickel-Osmium</td>
+                <td class="s8">nickel</td>
+                <td class="s8">osmium</td>
+                <td class="s8">iridium</td>
+                <td class="s8">nickel</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R145" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">146</div>
+                </th>
+                <td class="s0">Rhea Pyrolusite</td>
+                <td class="s0">pyrolusite</td>
+                <td class="s0">apatite</td>
+                <td class="s0">tantalite</td>
+                <td class="s0">pyrochlore</td>
+                <td class="s0">10</td>
+                <td class="s0">0,45</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R146" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">147</div>
+                </th>
+                <td class="s8">Rhea Redstone</td>
+                <td class="s8">redstone</td>
+                <td class="s8">redstone</td>
+                <td class="s8">ruby</td>
+                <td class="s8">cinnabar</td>
+                <td class="s8">60</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R147" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">148</div>
+                </th>
+                <td class="s0">Rhea Tin</td>
+                <td class="s0">tin</td>
+                <td class="s0">tin</td>
+                <td class="s0">cassiterite</td>
+                <td class="s0">tin</td>
+                <td class="s0">50</td>
+                <td class="s0">0,45</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R148" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">149</div>
+                </th>
+                <td class="s8">Titan Beryllium</td>
+                <td class="s8">beryllium</td>
+                <td class="s8">beryllium</td>
+                <td class="s8">emerald</td>
+                <td class="s8">thorium</td>
+                <td class="s8">30</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R149" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">150</div>
+                </th>
+                <td class="s0">Titan Gold</td>
+                <td class="s0">gold</td>
+                <td class="s0">gold</td>
+                <td class="s0">gold</td>
+                <td class="s0">platinum</td>
+                <td class="s0">30</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R150" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">151</div>
+                </th>
+                <td class="s8">Titan Naquadah</td>
+                <td class="s8">naquadah</td>
+                <td class="s8">naquadah</td>
+                <td class="s8">naquadah</td>
+                <td class="s8">naquadah_enriched</td>
+                <td class="s8">30</td>
+                <td class="s8">0,45</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R151" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">152</div>
+                </th>
+                <td class="s0">Titan Nickel-Iridium</td>
+                <td class="s0">nickel</td>
+                <td class="s0">iridium</td>
+                <td class="s0">palladium</td>
+                <td class="s0">nickel</td>
+                <td class="s0">10</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R152" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">153</div>
+                </th>
+                <td class="s8">Titan Nickel-Osmium</td>
+                <td class="s8">nickel</td>
+                <td class="s8">osmium</td>
+                <td class="s8">iridium</td>
+                <td class="s8">nickel</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R153" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">154</div>
+                </th>
+                <td class="s0">Titan Rutile</td>
+                <td class="s0">rutile</td>
+                <td class="s0">titanium</td>
+                <td class="s0">bauxite</td>
+                <td class="s0"></td>
+                <td class="s0">8</td>
+                <td class="s0">0,45</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R154" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">155</div>
+                </th>
+                <td class="s8">Titan Arsenic</td>
+                <td class="s8">arsenic</td>
+                <td class="s8">bismuth</td>
+                <td class="s8">antimony</td>
+                <td class="s8">antimony</td>
+                <td class="s8">60</td>
+                <td class="s8">0,55</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R155" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">156</div>
+                </th>
+                <td class="s0">Oberon Brown Limonite</td>
+                <td class="s0">brown_limonite</td>
+                <td class="s0">yellow_limonite</td>
+                <td class="s0">banded_iron</td>
+                <td class="s0">malachite</td>
+                <td class="s0">120</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R156" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">157</div>
+                </th>
+                <td class="s8">Oberon Galena</td>
+                <td class="s8">galena</td>
+                <td class="s8">galena</td>
+                <td class="s8">silver</td>
+                <td class="s8">lead</td>
+                <td class="s8">40</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R157" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">158</div>
+                </th>
+                <td class="s0">Oberon Grossular</td>
+                <td class="s0">grossular</td>
+                <td class="s0">spessartine</td>
+                <td class="s0">pyrolusite</td>
+                <td class="s0">tantalite</td>
+                <td class="s0">20</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R158" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">159</div>
+                </th>
+                <td class="s8">Oberon Naquadah</td>
+                <td class="s8">naquadah</td>
+                <td class="s8">naquadah</td>
+                <td class="s8">naquadah</td>
+                <td class="s8">naquadah_enriched</td>
+                <td class="s8">30</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R159" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">160</div>
+                </th>
+                <td class="s0">Oberon Nickel-Osmium</td>
+                <td class="s0">nickel</td>
+                <td class="s0">osmium</td>
+                <td class="s0">iridium</td>
+                <td class="s0">nickel</td>
+                <td class="s0">10</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R160" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">161</div>
+                </th>
+                <td class="s8">Oberon Platinum</td>
+                <td class="s8">platinum</td>
+                <td class="s8">chrome</td>
+                <td class="s8">cooperite</td>
+                <td class="s8">palladium</td>
+                <td class="s8">10</td>
+                <td class="s8">0,25</td>
+                <td class="s8">5-&gt;55</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R161" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">162</div>
+                </th>
+                <td class="s0">Oberon Tungsten</td>
+                <td class="s0">tungsten</td>
+                <td class="s0">silicon</td>
+                <td class="s0">iron</td>
+                <td class="s0">banded_iron</td>
+                <td class="s0">10</td>
+                <td class="s0">0,25</td>
+                <td class="s0">5-&gt;55</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R162" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">163</div>
+                </th>
+                <td class="s8">Venus Bauxite Vein</td>
+                <td class="s8">bauxite</td>
+                <td class="s8">ilmenite</td>
+                <td class="s8">aluminium</td>
+                <td class="s8">ilmenite</td>
+                <td class="s8">50</td>
+                <td class="s8">0,75</td>
+                <td class="s8">5-&gt;90</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R163" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">164</div>
+                </th>
+                <td class="s0">Venus Diamond Vein</td>
+                <td class="s0">graphite</td>
+                <td class="s0">graphite</td>
+                <td class="s0">graphite</td>
+                <td class="s0">diamond</td>
+                <td class="s0">50</td>
+                <td class="s0">0,3</td>
+                <td class="s0">5-&gt;90</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R164" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">165</div>
+                </th>
+                <td class="s8">Venus Diatomite Vein</td>
+                <td class="s8">diatomite</td>
+                <td class="s8">trona</td>
+                <td class="s8">diatomite</td>
+                <td class="s8">trona</td>
+                <td class="s8">50</td>
+                <td class="s8">0,75</td>
+                <td class="s8">5-&gt;90</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R165" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">166</div>
+                </th>
+                <td class="s0">Venus Galena Vein</td>
+                <td class="s0">galena</td>
+                <td class="s0">silver</td>
+                <td class="s0">lead</td>
+                <td class="s0">silver</td>
+                <td class="s0">50</td>
+                <td class="s0">0,3</td>
+                <td class="s0">5-&gt;90</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R166" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">167</div>
+                </th>
+                <td class="s8">Venus Kyanite Vein</td>
+                <td class="s8">kyanite</td>
+                <td class="s8">mica</td>
+                <td class="s8">pollucite</td>
+                <td class="s8">cassiterite</td>
+                <td class="s8">50</td>
+                <td class="s8">0,3</td>
+                <td class="s8">5-&gt;90</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R167" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">168</div>
+                </th>
+                <td class="s0">Venus Limonite Vein</td>
+                <td class="s0">yellow_limonite</td>
+                <td class="s0">brown_limonite</td>
+                <td class="s0">banded_iron</td>
+                <td class="s0">malachite</td>
+                <td class="s0">50</td>
+                <td class="s0">0,3</td>
+                <td class="s0">5-&gt;90</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R168" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">169</div>
+                </th>
+                <td class="s8">Venus Redstone Vein</td>
+                <td class="s8">redstone</td>
+                <td class="s8">ruby</td>
+                <td class="s8">cinnabar</td>
+                <td class="s8">chromite</td>
+                <td class="s8">50</td>
+                <td class="s8">0,3</td>
+                <td class="s8">5-&gt;90</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R169" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">170</div>
+                </th>
+                <td class="s0">Venus Salt Vein</td>
+                <td class="s0">salt</td>
+                <td class="s0">pollucite</td>
+                <td class="s0">spodumene</td>
+                <td class="s0">lepidolite</td>
+                <td class="s0">50</td>
+                <td class="s0">0,3</td>
+                <td class="s0">5-&gt;90</td>
+                <td class="s0">14x32</td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr style="height: 20px">
+                <th id="1125154267R170" style="height: 20px;" class="row-headers-background">
+                    <div class="row-header-wrapper" style="line-height: 20px">171</div>
+                </th>
+                <td class="s8">Venus Trona Vein</td>
+                <td class="s8">trona</td>
+                <td class="s8">talc</td>
+                <td class="s8">salt</td>
+                <td class="s8">talc</td>
+                <td class="s8">50</td>
+                <td class="s8">0,3</td>
+                <td class="s8">5-&gt;90</td>
+                <td class="s8">14x32</td>
+                <td class="s8"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s0"></td>
+                <td class="s9">X</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
